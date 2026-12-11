@@ -1,4 +1,5 @@
-﻿# Phiếu cá nhân · Day 25 — Nguyễn Bình Anh (2A202604063 · P1)
+﻿- Mã sinh viên đầy đủ: **2A202604063**
+# Phiếu cá nhân · Day 25 — Nguyễn Bình Anh (2A202604063 · P1)
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
@@ -24,3 +25,4 @@ Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chi�
 3. **Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?**
    - Nhóm bắt buộc chọn quyết định **Hold** (và giữ nguyên trạng thái `Hold` đến lúc nộp bài vì không đủ tối thiểu 8 box trong bán kính ngang 50 m để kết luận chất lượng lô).
    - Đồng thời ghi rõ trường `"qc_shortfall": "Còn 7 box trong bán kính 50 m sau sửa"` vào đối tượng của lô đó trong tệp `ket-qua/diagnosis.json` (và giải thích lý do trong `ket-qua/decision.md`).
+
