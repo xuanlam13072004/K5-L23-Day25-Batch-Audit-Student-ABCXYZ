@@ -1,0 +1,5 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo5,box,Car,add_box,CVAT-4102,Bo sung vat the bi model bo sot tren CVAT,1,missing,x=-12.09 y=-3.19 l=5.77 w=1.96 h=1.74 yaw=0.0,Y
+lo5,box,Bus,add_box,CVAT-4103,Bo sung box Bus tren CVAT,1,missing,x=27.26 y=6.55 l=12.90 w=3.42 h=2.86 yaw=0.0,Y
+lo5,box,Car,add_box,CVAT-4104,Bo sung box Car tren CVAT,1,missing,x=28.29 y=-0.75 l=3.67 w=1.39 h=1.50 yaw=0.0,Y
+lo5,box,Pedestrian,review_warn,611,Kiem tra box co warn=l score thap 0.21,1,l=1.43 w=0.66 h=1.81,l=1.43 w=0.66 h=1.81,Y
