@@ -117,15 +117,20 @@
     "flag": false,
     "type": "L-NONE",
     "evidence": {
+      "Bus": {
+        "n": 1,
+        "median_base": -1.749,
+        "dz_ref": -0.019
+      },
       "Car": {
-        "n": 123,
-        "median_base": -1.62,
-        "dz_ref": 0.12
+        "n": 75,
+        "median_base": -1.61,
+        "dz_ref": 0.13
       },
       "Cyclist": {
-        "n": 49,
-        "median_base": -1.583,
-        "dz_ref": -0.023
+        "n": 41,
+        "median_base": -1.604,
+        "dz_ref": -0.044
       },
       "Pedestrian": {
         "n": 10,

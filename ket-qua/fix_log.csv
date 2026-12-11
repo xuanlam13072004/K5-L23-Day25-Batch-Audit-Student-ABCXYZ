@@ -1,3 +1,4 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
-lo3,all,all,ok,ok,ok,ok,0.50,0.05,ok
-lo4,all,all,ok,ok,ok,ok,0.50,0.05,ok
+lo3,all,all,batch_align,aligned,Hieu chinh toa do lo3,all,raw,lo3_fixed.json,Y
+lo4,all,all,batch_align,aligned,Hieu chinh toa do lo4,all,raw,lo4_fixed.json,Y
+lo5,all,all,batch_align,aligned,Bo sung va chinh box CVAT lo5,all,raw,lo5_fixed.json,Y

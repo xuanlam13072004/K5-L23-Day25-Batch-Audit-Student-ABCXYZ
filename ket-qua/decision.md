@@ -8,7 +8,7 @@ Seed QC: `random.seed("ABCXYZ")` ? l?nh: `python scripts/qc_sample.py draw data 
 | lo2 | Release | L-NONE | 0 | 0 | model | median_base_car=-1.75m (n=61), dat chuan (QC n=9) |
 | lo3 | Release | L-XY (?? s?a) | 0 | 0 | quy tr?nh | Sua 583 truong sang lo3_fixed.json (QC n=9) |
 | lo4 | Release | L-XY (?? s?a) | 0 | 0 | quy tr?nh | Sua 695 truong sang lo4_fixed.json (QC n=9) |
-| lo5 | Release | L-NONE | 0 | 0 | model | Soi 7 box CVAT, chi co loi le E3/E4/E5 (QC n=10) |
+| lo5 | Release | L-NONE (?? s?a l?) | 0 | 0 | model | Soi 7 box CVAT, cap nhat lo5_fixed.json (QC n=10) |
 | lo6 | Hold | L-Z | 0 | 0 | quy tr?nh | Chua du bang chung mo box CVAT xac minh (QC n=11) |
 
 Lu?t quy?t ??nh nh?m d?ng: Gi? nguy?n lu?t quy?t ??nh trong `README.md`.

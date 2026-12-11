@@ -54,11 +54,11 @@
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "Soi 7 box CVAT: chi co loi le E3/E4/E5 o ria xa, khong loi ca lo.",
+      "evidence": "Soi 7 box CVAT va cap nhat lo5_fixed.json; chi co loi le E3/E4/E5 o ria xa.",
       "verdict": "Release",
       "root_cause": "model",
       "opened": 7,
-      "final_file": ""
+      "final_file": "lo5_fixed.json"
     },
     "lo6": {
       "flag": true,
