@@ -12,9 +12,9 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
 | 2A202604063 | Nguyen Binh Anh | P1 | Điều phối và Git, giữ lo1, lo2 |
-| | Xuan Lam | P2 | Python và dữ liệu, giữ lo3, lo4 |
-| | Vinh Le | P3 | CVAT và nhật ký, giữ lo5 |
-| | Minh Nguyen | P4 | QC và trình bày, giữ lo6 |
+| 2A202604051| Nguyễn Xuân Lam | P2 | Python và dữ liệu, giữ lo3, lo4 |
+| 2A202604059| Lê Quang Vinh | P3 | CVAT và nhật ký, giữ lo5 |
+| 2A202603349| Nguyễn Tuấn Minh | P4 | QC và trình bày, giữ lo6 |
 
 ## Chia vòng
 
