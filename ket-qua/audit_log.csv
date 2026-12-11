@@ -1,0 +1,8 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f29,p5,Car,2,P1,Y,E6,nang,box,N,Box ma ve nham vao cong trinh/cay coi
+lo1,s01f29,p7,Cyclist,2,P1,Y,E6,nang,box,N,Box ma tren tan cay gay lech trung vi do cao
+lo1,s01f29,p37,Cyclist,2,P1,Y,OK,,box,N,Xe dap that cham dung mat duong LiDAR
+lo1,s01f59,p1,Cyclist,2,P1,Y,E6,nang,box,N,Box ma tren bui cay khong co vat the
+lo2,s01f05,p3,Cyclist,2,P1,Y,E3,nhe,box,N,Xe dap that nhung chieu cao box hoi thap
+lo2,s01f05,p4,Car,2,P1,Y,E3,nhe,box,N,Loi le kich thuoc chieu cao box
+lo2,s01f44,p6,Cyclist,2,P1,Y,OK,,box,N,Huong va tam box khop vat the tren camera
