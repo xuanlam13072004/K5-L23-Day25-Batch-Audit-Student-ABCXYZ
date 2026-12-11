@@ -13,7 +13,7 @@ lo5,s02f33,611,Pedestrian,1,P3,Y,E3,nhe,box,N,Co warn l score 0.21 length 1.43m 
 lo5,s02f33,690,Cyclist,1,P3,Y,E4,nhe,box,N,Box xa tam y=40.46 z=-2.24 score thap 0.29
 lo5,s04f58,290,Cyclist,1,P3,Y,OK,,box,N,Box xa tam score rat thap 0.12 da kiem tra vi tri
 lo5,s05f19,CVAT-4104,Car,1,P3,Y,E3,nhe,box,Y,Box them tay tren CVAT width 1.39m hoi hep yaw 0.0
-lo6,s01f43,CVAT-19,Car,2,P4,Y,,,box,N,"kich thuoc trong nguong Car, H sat nguong duoi; doi chieu day box voi mat duong de xac minh L-Z""
+lo6,s01f43,CVAT-19,Car,2,P4,Y,,,box,N,"kich thuoc trong nguong Car, H sat nguong duoi; doi chieu day box voi mat duong de xac minh L-Z"
 lo6,s01f56,CVAT-76,Car,2,P4,Y,,,box,N,"kich thuoc trong nguong Car; kiem tra day box so voi mat duong vi lo6 bi canh bao L-Z"
 lo6,s02f34,CVAT-105,Car,2,P4,Y,,,box,N,"kich thuoc trong nguong Car; can doi chieu do cao day box voi camera"
 lo6,s03f57,CVAT-122,Car,2,P4,Y,,,box,N,"kich thuoc trong nguong Car, chieu dai gan can duoi; chua du de ket luan L-Z neu chua xac minh day box"
