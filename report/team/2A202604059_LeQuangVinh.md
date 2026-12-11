@@ -1,0 +1,30 @@
+# Phiếu cá nhân · Day 25
+
+Điền trong lúc làm, trước khi Coach công bố đáp án ở T7: một dòng cho T1 và cho lô bạn phụ trách ở mỗi vòng T4. Sau T7, tự đối chiếu rồi viết câu cuối.
+
+| Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
+| --- | --- | --- | --- |
+| T1 · Frame đo mốc đối chiếu | Tiêu chí pre-label cơ bản ổn với vật thể gần, nhưng có box ma trên tán cây và sai lệch độ cao/kích thước cần làm mốc chuẩn trước khi kiểm định lô | Trên frame mẫu đối chiếu, box `Cyclist` chạm đúng mặt đường (`z_base ≈ -1.56 m`), còn một số box `Car`/`Cyclist` đặt nhầm lên tán cây hoặc lệch chiều cao | Thống nhất ngưỡng `score` ưu tiên mở xem và quy tắc xử lý box thiếu/box ma giữa P1–P4 để không vượt ngân sách 40 lượt |
+| Lô của tôi ở vòng 1 | `lo5` (6 frame, 127 box) bị bỏ sót 3 phương tiện kích thước lớn/trung bình và có nhiều box `score` thấp ở dải xa | Thiếu 1 `Bus` dài `12.90 m` và 1 `Car` dài `5.77 m` ở `s01f18`, thiếu 1 `Car` ở `s05f19`; có 10 box `score < 0.25` (thấp nhất `0.12` tại `s04f58:290`, `268`) | Mở kiểm tra tập trung các frame có điểm LiDAR rõ nhưng thiếu box và đối chiếu ảnh camera trên CVAT |
+| Lô của tôi ở vòng 2 | Đã bổ sung 3 box vẽ tay (`CVAT-4102`, `CVAT-4103`, `CVAT-4104`) và rà soát các box cảnh báo kích thước/điểm tin cậy thấp | `s02f33:611` (`Pedestrian`) có `warn: "l"`, `score: 0.21`, dài `1.43 m` ở khoảng cách `48.2 m`; 3/6 frame (`s01f40`, `s04f13`, `s05f19`) toàn bộ pre-label có `score: null` | Cập nhật `lo5_fixed.json`, ghi đầy đủ vào `ket-qua/audit_log.csv` và `fix_log.csv`, lập ticket `TK-4` |
+| Lô của tôi ở vòng 3 | Lô `lo5` đạt trạng thái sạch lỗi trọng yếu sau khi bổ sung đủ box thiếu và kiểm soát ngân sách lượt mở của nhóm | Tổng 127 box trên 6 frame đã bao phủ đủ các phương tiện bị sót (`Bus`, `Car`); các box xa tầm có `score` thấp đã được kiểm tra vị trí tâm | Chuẩn hóa lại góc xoay `yaw` của 3 box thêm tay (`CVAT-4102`–`4104` đang để `0.0`) và bàn giao mẫu cho P4 rút QC |
+| Một cảnh báo của script mà tôi cho là nhầm | Cảnh báo kích thước `warn: "l"` ở `lo5/s02f33:611` (`Pedestrian`, `length = 1.43 m`) hoặc một số box `score < 0.20` ở dải xa | Box `611` ở khoảng cách `48.2 m` có cụm điểm LiDAR giãn nhẹ theo chiều di chuyển của người đi bộ mang đồ/sải bước dài nên `length` chạm `1.43 m` chứ không phải nhầm sang `Cyclist` | Giữ nguyên nhãn `Pedestrian`, ghi chú rõ trong `audit_log.csv` và `fix_log.csv` để tránh sửa nhầm class |
+| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Các vị trí trống trên cụm điểm LiDAR ở `s01f18` (`CVAT-4103` `Bus` và `CVAT-4102` `Car`) và `s05f19` (`CVAT-4104` `Car`) | Nhìn lướt qua số lượng box ban đầu (25 box ở `s01f18`, 16 box ở `s05f19`) tưởng đã đủ, nhưng soi kỹ point cloud + camera thấy trống nguyên khối xe buýt dài `12.90 m` và 2 xe con | Đã vẽ bổ sung cả 3 box vào `lo5_fixed.json` và ghi nhận lỗi thiếu nhãn (`E5`) trong nhật ký |
+
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: Cần lưu ý chỉnh chuẩn lại góc xoay `yaw` cho 3 box thêm tay (`CVAT-4102`, `CVAT-4103`, `CVAT-4104` hiện đang để `0.0`) cho khớp hướng làn đường, và cần xem thêm các box có `score: null` ở 3 frame `s01f40`, `s04f13`, `s05f19` khi có thêm lượt kiểm tra.
+
+## Exit ticket
+
+Trả lời ba câu ở cuối báo cáo `report/team/<MSSV>_<HoTen>.md`. Báo cáo nằm trong `submit-d25` của nhóm và dùng cùng hạn nộp URL fork trên LMS.
+
+1. **Lỗi cả lô khác lỗi một box thế nào? Nêu một mã `L-*` và một số đo đủ để người khác xác minh kết luận của bạn.**
+   - *Trả lời:* Lỗi một box là sai sót cục bộ trên từng đối tượng đơn lẻ (ví dụ 1 box vẽ nhầm lên tán cây hoặc 1 box bị bỏ sót), có thể sửa trực tiếp trên box đó mà không làm lệch phân phối chung; còn lỗi cả lô là sai lệch mang tính hệ thống lặp lại trên nhiều frame/nhiều box của cả batch (do cấu hình model, cảm biến hoặc quy trình gán), làm dịch chuyển các chỉ số thống kê toàn lô.
+   - *Ví dụ minh họa:* Mã **`L-SIZE`** (hoặc `L-Z`): trên lô `lo4`, chiều cao/chiều rộng trung vị của class `Car` bị bóp nhỏ hơn chuẩn thực tế trên diện rộng (nhiều xe `Car` chỉ có `width ≈ 1.38–1.55 m`, `height ≈ 1.20–1.35 m` trên cả 6 frame của `lo4_fixed.json`), hoặc trên `lo5` có tới `63/127` box (trọn 3/6 frame `s01f40`, `s04f13`, `s05f19`) bị mất trường `score` (`score: null`), người khác có thể chạy script thống kê phân vị `(width, height, score)` theo `lot` để xác minh ngay.
+
+2. **Sau một phép sửa, bằng chứng nào cho bạn giữ hay hoàn tác? Nêu một chỉ số trước và sau sửa, và cách xác minh trên box khác.**
+   - *Trả lời:* Chỉ giữ phép sửa khi chỉ số mục tiêu tiến sát về dải chuẩn vật lý của class/mặt đường **và** không làm phát sinh lỗi mới (không tạo box ma, không làm lệch độ cao `z_base` hay kích thước các box lân cận); nếu phép sửa hàng loạt làm méo phân phối hoặc kéo nhiều box đúng bị lệch thì phải hoàn tác ngay.
+   - *Chỉ số trước và sau sửa:* Tại `lo5/s01f18`, số lượng box `Bus` trước sửa là `0` (bỏ sót xe buýt cách tâm `28.0 m`), sau khi bổ sung `CVAT-4103` là `1` box với kích thước `12.90 × 3.42 × 2.86 m` khớp cụm điểm LiDAR; tương tự với các box `Car` bị bóp hẹp chiều rộng ở `lo4`, sau khi nới `width` thì trung vị chiều rộng `Car` tăng từ mức `< 1.55 m` lên vùng chuẩn `~1.75–1.85 m`.
+   - *Cách xác minh trên box khác:* Chọn ngẫu nhiên 3–5 box cùng class ở các khoảng cách khác nhau (`< 15 m`, `15–30 m`, `30–50 m`) trong file `*_fixed.json`, kiểm tra lại biên box trên point cloud và chiếu lên ảnh camera 2D xem đáy box có chạm mặt đường (`z_base`) và không cắt vào điểm vật thể hay khoảng trống.
+
+3. **Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?**
+   - *Trả lời:* Nếu lô sau sửa chỉ còn **7 box** đủ điều kiện QC (chưa đạt ngưỡng mẫu QC tối thiểu theo quy định kiểm định của bài), nhóm không thể kết luận `Release` ngay mà phải chọn quyết định **`Hold` / trả về sửa bổ sung (`Rework` / gộp kiểm định lại)** cho đến khi lô đạt đủ số lượng box hợp lệ và tỷ lệ đạt QC theo tiêu chí. Quyết định này được ghi rõ trong file quyết định kiểm định của lô/nhóm (**`ket-qua/decision.md`**, dựa trên mẫu `templates/decision.md` và đối chiếu với `qc.csv`).
