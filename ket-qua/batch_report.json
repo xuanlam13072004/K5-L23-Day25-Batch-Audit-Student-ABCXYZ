@@ -1,0 +1,144 @@
+[
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "Car": {
+        "n": 142,
+        "median_base": -1.622,
+        "dz_ref": 0.118
+      },
+      "Cyclist": {
+        "n": 69,
+        "median_base": -1.183,
+        "dz_ref": 0.377
+      },
+      "Pedestrian": {
+        "n": 9,
+        "median_base": -1.14,
+        "dz_ref": 0.32
+      }
+    }
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "Bus": {
+        "n": 4,
+        "median_base": -1.311,
+        "dz_ref": 0.419
+      },
+      "Car": {
+        "n": 82,
+        "median_base": -1.774,
+        "dz_ref": -0.034
+      },
+      "Cyclist": {
+        "n": 34,
+        "median_base": -1.442,
+        "dz_ref": 0.118
+      },
+      "Pedestrian": {
+        "n": 14,
+        "median_base": -1.356,
+        "dz_ref": 0.104
+      },
+      "Truck": {
+        "n": 11,
+        "median_base": -1.699,
+        "dz_ref": -0.049
+      }
+    }
+  },
+  {
+    "lot": "lo3",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "Car": {
+        "n": 138,
+        "median_base": -1.719,
+        "dz_ref": 0.021
+      },
+      "Cyclist": {
+        "n": 38,
+        "median_base": -1.546,
+        "dz_ref": 0.014
+      },
+      "Pedestrian": {
+        "n": 7,
+        "median_base": -1.73,
+        "dz_ref": -0.27
+      }
+    }
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "Car": {
+        "n": 135,
+        "median_base": -1.699,
+        "dz_ref": 0.041
+      },
+      "Cyclist": {
+        "n": 30,
+        "median_base": -1.139,
+        "dz_ref": 0.421
+      },
+      "Pedestrian": {
+        "n": 5,
+        "median_base": -1.567,
+        "dz_ref": -0.107
+      }
+    }
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "Car": {
+        "n": 123,
+        "median_base": -1.62,
+        "dz_ref": 0.12
+      },
+      "Cyclist": {
+        "n": 49,
+        "median_base": -1.583,
+        "dz_ref": -0.023
+      },
+      "Pedestrian": {
+        "n": 10,
+        "median_base": -1.333,
+        "dz_ref": 0.127
+      }
+    }
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "Car": {
+        "n": 128,
+        "median_base": -1.23,
+        "dz_ref": 0.51
+      },
+      "Cyclist": {
+        "n": 59,
+        "median_base": -0.89,
+        "dz_ref": 0.67
+      },
+      "Pedestrian": {
+        "n": 5,
+        "median_base": -0.852,
+        "dz_ref": 0.608
+      }
+    }
+  }
+]

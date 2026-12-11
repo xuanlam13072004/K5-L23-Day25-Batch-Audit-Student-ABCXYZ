@@ -1,0 +1,75 @@
+{
+  "group": "ABCXYZ",
+  "lots": {
+    "lo1": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Canh bao gia L-Z do box ma E6 tren cay; soi 4 box CVAT xe that cham dat.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 4,
+      "final_file": ""
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "median_base_car=-1.75m (n=61); soi 3 box CVAT dat chuan.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "align": "batch"
+      },
+      "evidence": "Da hieu chinh 583 truong toa do/kich thuoc sang lo3_fixed.json.",
+      "verdict": "Release",
+      "root_cause": "quy tr?nh",
+      "opened": 0,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "align": "batch"
+      },
+      "evidence": "Da hieu chinh 695 truong toa do/kich thuoc sang lo4_fixed.json.",
+      "verdict": "Release",
+      "root_cause": "quy tr?nh",
+      "opened": 0,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Soi 7 box CVAT: chi co loi le E3/E4/E5 o ria xa, khong loi ca lo.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 7,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {},
+      "evidence": "Chua mo box CVAT xac minh va chua sua lo6.",
+      "verdict": "Hold",
+      "root_cause": "quy tr?nh",
+      "opened": 0,
+      "final_file": ""
+    }
+  }
+}
