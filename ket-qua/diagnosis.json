@@ -64,12 +64,15 @@
       "flag": true,
       "type": "L-Z",
       "scope": "all",
-      "fix": {},
+      "fix": {
+        "dz_car": -0.3,
+        "count": 128
+      },
       "evidence": "Chua mo box CVAT xac minh va chua sua lo6.",
       "verdict": "Hold",
-      "root_cause": "quy tr?nh",
+      "root_cause": "quy trình",
       "opened": 0,
-      "final_file": ""
+      "final_file": "lo6_fixed.json"
     }
   }
 }

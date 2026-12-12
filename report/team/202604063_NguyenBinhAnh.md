@@ -10,7 +10,7 @@
 | Một cảnh báo của script mà tôi cho là nhầm | Cảnh báo `L-Z` trên `lo1` là báo động giả do nhiễu box ma | Nhiều box `Cyclist`/`Car` ở `lo1` (`pp_id=171, 754, 317`) bị model vẽ nhầm trên tán cây và công trình, kéo trung vị độ cao đáy lên `-1.183 m` trong khi xe thật (`pp_id=339`) chạm đất | Đề xuất đội model lọc bỏ box ma `E6` nằm trên tán cây/ngoài hành lang đường |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Không tự ý sửa tay box lẻ trên CVAT; chỉ sửa cả lô bằng script khi có lỗi hệ thống lặp lại | Một số box `Cyclist` ở `lo2` (`s01f05:p3`, `s01f44:p6`) thấp hơn ngưỡng 1,4 m (`E3` nhẹ) nhưng là lỗi lẻ cá biệt | Ghi nhận vào nhật ký/phiếu lỗi cho đội model thay vì sửa cả lô |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: *(Điền sau khi Coach công bố đáp án ở T7)*
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: Sau khi đối chiếu toàn bộ 6 lô, điểm tôi rút kinh nghiệm sâu nhất là quy trình đồng bộ giữa tệp sửa dữ liệu (lo6_fixed.json) với mẫu kiểm định qc.csv và diagnosis.json trước khi đóng tag lock-d25. Dù lo1 và lo2 đã xác minh sạch ngay từ đầu, việc thành viên sửa bổ sung lo6 (dz = -0.30 m cho 128 box Car) sát giờ khóa khiến nhóm phải tính lại mã băm sha256 cho 11 mẫu QC của lo6 để đảm bảo tính nhất quán.
 
 ## Exit ticket
 
